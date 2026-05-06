@@ -1,16 +1,137 @@
-# React + Vite
+# 🌟 Aurora Fragrance — Luxury Perfume Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aurora Fragrance is a modern luxury perfume landing page built using React and Tailwind CSS.  
+The project focuses on creating a premium, responsive, and visually elegant user interface with modern frontend design principles.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+- Modern Luxury UI Design
+- Fully Responsive Layout
+- Premium Hero Section
+- Featured Perfume Collection
+- Brand Story Section
+- Customer Testimonials
+- Newsletter Subscription Section
+- Elegant Footer
+- Smooth Hover Effects
+- Glassmorphism UI Elements
+- Clean Component Structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- Tailwind CSS
+- Vite
+- Framer Motion
+- React Icons
+- Lucide React
+
+---
+
+## 📂 Project Structure
+
+```bash
+src/
+│
+├── assets/
+│
+├── components/
+│   └── Navbar.jsx
+│
+├── sections/
+│   ├── Hero.jsx
+│   ├── Featured.jsx
+│   ├── Story.jsx
+│   ├── Testimonials.jsx
+│   ├── Newsletter.jsx
+│   └── Footer.jsx
+│
+├── App.jsx
+└── main.jsx
+```
+
+---
+
+## 📸 Preview
+
+Luxury perfume landing page with:
+- cinematic hero section
+- premium product cards
+- elegant typography
+- modern responsive design
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/aurora-fragrance.git
+```
+
+Go to project folder:
+
+```bash
+cd aurora-fragrance
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run development server:
+
+```bash
+npm run dev
+```
+
+---
+
+## 🌐 Deployment
+
+You can deploy this project easily on:
+
+- Vercel
+- Netlify
+
+---
+
+## 🎨 Design Highlights
+
+- Dark luxury aesthetic
+- Gold accent color palette
+- Smooth UI interactions
+- Responsive grid layouts
+- Modern glassmorphism effects
+
+---
+
+## 📚 What I Learned
+
+Through this project I practiced:
+
+- React component architecture
+- Tailwind CSS utility styling
+- Responsive design principles
+- Modern landing page structure
+- UI/UX composition
+- Reusable frontend components
+
+---
+
+## 📄 License
+
+This project is created for learning and portfolio purposes.
+
+---
+
+## 👨‍💻 Author
+
+Developed by Manav Pal
